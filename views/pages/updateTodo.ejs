@@ -1,0 +1,22 @@
+<%- include("partials/header")%>
+    <div class="table-container">
+        <h2 class="title">Update Todo</h2>
+        <div><a href="/" class="btn">Back</a></div>
+        <form action="/update-todo/<%=todo._id%>" method="post">
+            <div class="update-todo">
+                <div class="form-group">
+                    <label for="title" class="text-light">Title</label>
+                    <input type="text" placeholder="type todo here" name="title" value="<%=todo.title%>">
+                </div>
+                <div class="form-group">
+                    <label for="desc" class="text-light">Description</label>
+                    <input type="text" placeholder="type todo here" name="desc" value="<%=todo.desc%>">
+                </div>
+                <div class="form-group">
+                   <button type="submit" class="btn">Save</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

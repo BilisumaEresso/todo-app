@@ -1,0 +1,140 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #f7f9fa;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #222;
+}
+
+.table-container {
+    background: #fff;
+    margin: 40px auto;
+    padding: 32px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    max-width: 700px;
+    min-width: 320px;
+}
+
+.title, .todo-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: #2d6cdf;
+    letter-spacing: 1px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 20px;
+    background: #2d6cdf;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 4px 2px;
+    transition: background 0.2s;
+    cursor: pointer;
+}
+.btn:hover {
+    background: #174a96;
+}
+
+form {
+    margin-top: 24px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #2d6cdf;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    font-size: 1rem;
+    background: #f4f6f8;
+    transition: border 0.2s;
+}
+input[type="text"]:focus {
+    border: 1.5px solid #2d6cdf;
+    outline: none;
+    background: #fff;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    background: #f9fafb;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+}
+
+th, td {
+    padding: 12px 10px;
+    text-align: center;
+}
+
+th {
+    background: #2d6cdf;
+    color: #fff;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+    background: #f1f5fa;
+}
+
+tr:hover {
+    background: #e3eefd;
+}
+
+.confirm {
+    margin-top: 24px;
+    padding: 18px;
+    background: #fff3f3;
+    border: 1px solid #ffbcbc;
+    border-radius: 8px;
+    color: #c0392b;
+    font-size: 1.1rem;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+@media (max-width: 600px) {
+    .table-container {
+        padding: 16px 6px;
+        min-width: unset;
+    }
+    table, th, td {
+        font-size: 0.95rem;
+    }
+    .title, .todo-title {
+        font-size: 1.8rem;
+    }
+    .btn {
+        padding: 6px 16px;
+        font-size: 0.9rem;
+    }
+    .confirm {
+        font-size: 1rem;
+    }
+}
